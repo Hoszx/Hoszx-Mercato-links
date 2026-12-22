@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IKARDIO GYM | Official Links</title>
+
+<style>
+:root {
+  --pink: #ed168b;
+  --pink-light: #ff65bd;
+  --black: #080509;
+  --card: rgba(12, 7, 13, .83);
+  --white: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background:
+    linear-gradient(rgba(12,4,12,.78), rgba(5,3,7,.88)),
+    url("logo.png") center center / 650px auto no-repeat fixed;
+  background-color: #080509;
+}
+
+.main-logo {
+  width: 260px;
+  max-width: 80%;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+  object-fit: contain;
+}
+
+/* Single logo watermark */
+body::before {
+  content: "";
+  position: fixed;
+  width: min(850px, 95vw);
+  height: min(850px, 95vw);
+  background-image: url("logo.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #160b17;
+  background-blend-mode: multiply;
+  opacity: .20;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1050px;
+  margin: auto;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: clamp(34px, 6vw, 58px);
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin: 0;
+  text-shadow: 0 0 20px #ed168b66;
+}
+
+.header h1 span {
+  color: var(--pink);
+}
+
+.header p {
+  letter-spacing: 4px;
+  color: #e8c8db;
+  font-size: 13px;
+}
+
+.line {
+  width: 120px;
+  height: 5px;
+  border-radius: 20px;
+  background: var(--pink);
+  margin: 20px auto;
+  box-shadow: 0 0 15px var(--pink);
+}
+
+/* Shared links */
+.socials {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.link-card {
+  width: 80%;        /* عرض الزرار */
+    margin: 0 auto;    /* توسيط الزرار */
+  min-height: 86px;
+  padding: 14px 12px;
+  border: 1px solid var(--pink);
+  border-radius: 20px;
+  background: var(--card);
+  box-shadow: 0 0 12px #ed168b35;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: white;
+  text-decoration: none;
+  transition: .25s;
+}
+
+.link-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 22px #ed168b88;
+  background: #351126;
+}
+
+.icon {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #580b38;
+  color: white;
+  font-size: 29px;
+  font-weight: bold;
+}
+
+.link-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.link-text strong {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.link-text small {
+  color: #e6d4df;
+  font-size: 13px;
+}
+
+.arrow {
+  color: var(--pink-light);
+  font-size: 27px;
+}
+
+/* InstaPay full-width */
+.instapay {
+  margin-bottom: 35px;
+  min-height: 82px;
+}
+
+.instapay .icon {
+  width: 80px;
+}
+
+/* Branches */
+.branches {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.branch-title {
+  text-align: center;
+  border: 1px solid var(--pink);
+  border-radius: 20px;
+  padding: 20px 10px;
+  background: var(--card);
+  box-shadow: 0 0 18px #ed168b55;
+  margin-bottom: 14px;
+}
+
+.branch-title .pin {
+  font-size: 36px;
+  color: var(--pink);
+}
+
+.branch-title h2 {
+  font-size: 24px;
+  margin: 8px 0;
+}
+
+.branch-title p {
+  font-size: 21px;
+  color: var(--pink);
+  font-weight: bold;
+  margin: 0;
+}
+
+.branch-links {
+  display: grid;
+  gap: 12px;
+}
+
+.branch-links .link-card {
+  min-height: 85px;
+  padding: 12px;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 45px;
+  color: #d4a4c2;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.footer span {
+  display: block;
+  width: 100px;
+  height: 5px;
+  border-radius: 10px;
+  background: var(--pink);
+  margin: 0 auto 18px;
+  box-shadow: 0 0 15px var(--pink);
+}
+
+@media(max-width: 650px) {
+  body {
+    padding: 25px 12px 40px;
+  }
+
+  .branches {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .link-card {
+    min-height: 75px;
+  }
+
+  .branch-title h2 {
+    font-size: 23px;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <header class="header">
+  <img src="logo.png" class="main-logo" alt="IKARDIO GYM">
+  <p>TRAIN HARD . STAY STRONG.</p>
+  <div class="line"></div>
+</header>
+  <!-- SHARED SOCIAL LINKS -->
+  <div class="socials">
+
+    <a class="link-card"
+       href="https://www.facebook.com/share/1HByUwzdre/"
+       target="_blank">
+      <div class="icon">f</div>
+      <div class="link-text">
+        <strong>Facebook</strong>
+        <small>Follow our page</small>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="link-card"
+       href="https://www.instagram.com/ikardiogym/"
+       target="_blank">
+      <div class="icon">📷</div>
+      <div class="link-text">
+        <strong>Instagram</strong>
+        <small>Follow our page</small>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+  </div>
+
+  <!-- SHARED INSTAPAY -->
+  <a class="link-card instapay"
+     href="https://ipn.eg/S/faridhassan120279/instapay/1QiNye"
+     target="_blank">
+    <div class="icon">💳</div>
+    <div class="link-text">
+      <strong>Pay with InstaPay</strong>
+      <small>Send money securely</small>
+    </div>
+    <span class="arrow">›</span>
+  </a>
+
+  <!-- BRANCHES -->
+  <div class="branches">
+
+    <!-- OBOUR -->
+   
+      <div class="branch-links">
+
+        <a class="link-card"
+           href="https://maps.app.goo.gl/zj3XQGawxhdfWya4A?g_st=ic"
+           target="_blank">
+          <div class="icon">📍</div>
+          <div class="link-text">
+            <strong>Obour City Location</strong>
+            <small>Find us on Google Maps</small>
+          </div>
+          <span class="arrow">›</span>
+        </a>
+
+        <a class="link-card"
+           href="tel:+201210900100">
+          <div class="icon">☎</div>
+          <div class="link-text">
+            <strong>Contact Us</strong>
+            <small>+20 121 090 0100</small>
+          </div>
+          <span class="arrow">›</span>
+        </a>
+
+        <a class="link-card"
+           href="https://wa.me/+201037607008"
+           target="_blank">
+          <div class="icon">🗨️</div>
+          <div class="link-text">
+            <strong>WhatsApp Obour</strong>
+            <small>Chat with IKARDIO GYM</small>
+          </div>
+          <span class="arrow">›</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- NASR CITY -->
+    
+
+      <div class="branch-links">
+
+        <a class="link-card"
+           href="https://maps.app.goo.gl/9wUhFA5q6J1MbkZj6?g_st=ic"
+           target="_blank">
+          <div class="icon">📍</div>
+          <div class="link-text">
+            <strong>Nasr City Location</strong>
+            <small>Find us on Google Maps</small>
+          </div>
+          <span class="arrow">›</span>
+        </a>
+
+        <a class="link-card"
+           href="tel:+201118055599">
+          <div class="icon">☎</div>
+          <div class="link-text">
+            <strong>Contact Us</strong>
+            <small>+20 111 805 5599</small>
+          </div>
+          <span class="arrow">›</span>
+        </a>
+
+        <a class="link-card"
+           href="https://wa.me/+201118055599"
+           target="_blank">
+          <div class="icon">🗨️</div>
+          <div class="link-text">
+            <strong>WhatsApp Nasr City</strong>
+            <small>Chat with IKARDIO GYM</small>
+          </div>
+          <span class="arrow">›</span>
+        </a>
+
+      </div>
+    </section>
+
+  </div>
+
+  <footer class="footer">
+    <span></span>
+    IKARDIO GYM · OFFICIAL LINKS
+  </footer>
+
+</div>
+</body>
+</html>
