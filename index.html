@@ -1,10 +1,11 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title> Mercato Optics| Official Links</title>
+<title>Mercato Optics | Official Links</title>
 
 <style>
 :root {
@@ -20,12 +21,15 @@
 }
 
 body {
+  margin: 0;
+  padding: 30px 20px 40px;
   background:
     linear-gradient(rgba(12,4,12,.78), rgba(5,3,7,.88)),
     url("logo.png") center center / 650px auto no-repeat fixed;
-  background-color: #080509;
+  background-color: var(--black);
 }
 
+/* Logo */
 .main-logo {
   width: 260px;
   max-width: 80%;
@@ -35,7 +39,7 @@ body {
   object-fit: contain;
 }
 
-/* Single logo watermark */
+/* Logo watermark */
 body::before {
   content: "";
   position: fixed;
@@ -55,6 +59,7 @@ body::before {
   pointer-events: none;
 }
 
+/* Main container */
 .container {
   width: 100%;
   max-width: 1050px;
@@ -94,50 +99,60 @@ body::before {
   box-shadow: 0 0 15px var(--pink);
 }
 
-/* Shared links */
+/* ALL BUTTONS - SAME DESIGN */
 .socials {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 14px;
   margin-bottom: 14px;
 }
 
 .link-card {
-  width: 80%;        /* عرض الزرار */
-    margin: 0 auto;    /* توسيط الزرار */
-  min-height: 86px;
+  width: 100%;
+  min-height: 82px;
   padding: 14px 12px;
+  margin: 0;
+
   border: 1px solid var(--pink);
   border-radius: 20px;
   background: var(--card);
-  box-shadow: 0 0 12px #ed168b35;
+  box-shadow: 0 0 12px #ed168b55;
+
   display: flex;
   align-items: center;
   gap: 14px;
-  color: white;
+
+  color: var(--white);
   text-decoration: none;
   transition: .25s;
 }
 
+/* Hover effect */
 .link-card:hover {
   transform: translateY(-3px);
   box-shadow: 0 0 22px #ed168b88;
   background: #351126;
 }
 
-.icon {
-  width: 55px;
+/* Same icon container */
+.link-card .icon {
+  width: 80px;
+  min-width: 80px;
   height: 55px;
   flex-shrink: 0;
+
   display: grid;
   place-items: center;
+
   border-radius: 13px;
   background: #580b38;
   color: white;
+
   font-size: 29px;
   font-weight: bold;
 }
 
+/* Button text */
 .link-text {
   flex: 1;
   min-width: 0;
@@ -154,74 +169,31 @@ body::before {
   font-size: 13px;
 }
 
+/* Arrow */
 .arrow {
   color: var(--pink-light);
   font-size: 27px;
+  flex-shrink: 0;
 }
 
-/* InstaPay full-width */
+/* InstaPay spacing only */
 .instapay {
   margin-bottom: 35px;
-  min-height: 82px;
-}
-
-.instapay .icon {
-  width: 80px;
-}
-  /* Make all buttons match InstaPay */
-.link-card {
-    min-height: 82px;
-}
-
-.link-card .icon {
-    width: 80px;
-    min-width: 80px;
 }
 
 /* Branches */
 .branches {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 22px;
-}
-
-.branch-title {
-  text-align: center;
-  border: 1px solid var(--pink);
-  border-radius: 20px;
-  padding: 20px 10px;
-  background: var(--card);
-  box-shadow: 0 0 18px #ed168b55;
-  margin-bottom: 14px;
-}
-
-.branch-title .pin {
-  font-size: 36px;
-  color: var(--pink);
-}
-
-.branch-title h2 {
-  font-size: 24px;
-  margin: 8px 0;
-}
-
-.branch-title p {
-  font-size: 21px;
-  color: var(--pink);
-  font-weight: bold;
-  margin: 0;
+  display: block;
+  width: 100%;
 }
 
 .branch-links {
   display: grid;
-  gap: 12px;
+  width: 100%;
+  gap: 14px;
 }
 
-.branch-links .link-card {
-  min-height: 85px;
-  padding: 12px;
-}
-
+/* Footer */
 .footer {
   text-align: center;
   margin-top: 45px;
@@ -240,122 +212,160 @@ body::before {
   box-shadow: 0 0 15px var(--pink);
 }
 
+/* Mobile responsive */
 @media(max-width: 650px) {
   body {
     padding: 25px 12px 40px;
   }
 
-  .branches {
-    grid-template-columns: 1fr;
-    gap: 28px;
+  .container {
+    width: 100%;
   }
 
   .link-card {
-    min-height: 75px;
-  }
-
-  .branch-title h2 {
-    font-size: 23px;
+    width: 100%;
+    min-height: 82px;
   }
 }
 </style>
 </head>
 
 <body>
+
 <div class="container">
 
+  <!-- HEADER -->
   <header class="header">
-  <img src="logo.png" class="main-logo" alt="IKARDIO GYM">
-  
-  <div class="line"></div>
-</header>
-  <!-- SHARED SOCIAL LINKS -->
+
+    <img src="logo.png"
+         class="main-logo"
+         alt="Mercato Optics">
+
+    <div class="line"></div>
+
+  </header>
+
+  <!-- FACEBOOK & INSTAGRAM -->
   <div class="socials">
 
     <a class="link-card"
        href="https://www.facebook.com/share/1G6EzTmQ36/?mibextid=wwXIfr"
-       target="_blank">
+       target="_blank"
+       rel="noopener noreferrer">
+
       <div class="icon">f</div>
+
       <div class="link-text">
         <strong>Facebook</strong>
         <small>Follow our page</small>
       </div>
+
       <span class="arrow">›</span>
+
     </a>
 
     <a class="link-card"
        href="https://www.instagram.com/mercato_optics?utm_source=ig_web_button_share_sheet&hvrq=ZDNlZDc0MzIxNw=="
-       target="_blank">
+       target="_blank"
+       rel="noopener noreferrer">
+
       <div class="icon">📷</div>
+
       <div class="link-text">
         <strong>Instagram</strong>
         <small>Follow our page</small>
       </div>
+
       <span class="arrow">›</span>
+
     </a>
 
   </div>
 
-  <!-- SHARED INSTAPAY -->
+  <!-- INSTAPAY -->
   <a class="link-card instapay"
      href="https://ipn.eg/S/faridhassan120279/instapay/1QiNye"
-     target="_blank">
+     target="_blank"
+     rel="noopener noreferrer">
+
     <div class="icon">💳</div>
+
     <div class="link-text">
       <strong>Pay with InstaPay</strong>
       <small>Send money securely</small>
     </div>
+
     <span class="arrow">›</span>
+
   </a>
 
-  <!-- BRANCHES -->
+  <!-- BRANCH LINKS -->
   <div class="branches">
 
-    <!-- OBOUR -->
-   
-      <div class="branch-links">
+    <div class="branch-links">
 
-        <a class="link-card"
-           href="https://maps.app.goo.gl/SWuCi6c6bDb3xhPe8?g_st=ic"
-           target="_blank">
-          <div class="icon">📍</div>
-          <div class="link-text">
-            <strong>Obour City Location</strong>
-            <small>Find us on Google Maps</small>
-          </div>
-          <span class="arrow">›</span>
-        </a>
+      <!-- OBOUR LOCATION -->
+      <a class="link-card"
+         href="https://maps.app.goo.gl/SWuCi6c6bDb3xhPe8?g_st=ic"
+         target="_blank"
+         rel="noopener noreferrer">
 
-        <a class="link-card"
-           href="tel:+201005313172">
-          <div class="icon">☎</div>
-          <div class="link-text">
-            <strong>Contact Us</strong>
-            <small>+201005313172</small>
-          </div>
-          <span class="arrow">›</span>
-        </a>
+        <div class="icon">📍</div>
 
-        <a class="link-card"
-           href="https://wa.me/+201005313172"
-           target="_blank">
-          <div class="icon">🗨️</div>
-          <div class="link-text">
-            <strong>WhatsApp Obour</strong>
-            <small>Chat with Us </small>
-          </div>
-          <span class="arrow">›</span>
-        </a>
+        <div class="link-text">
+          <strong>Obour City Location</strong>
+          <small>Find us on Google Maps</small>
+        </div>
 
-      </div>
-    </section>
+        <span class="arrow">›</span>
 
-    
+      </a>
+
+      <!-- CONTACT -->
+      <a class="link-card"
+         href="tel:+201005313172">
+
+        <div class="icon">☎</div>
+
+        <div class="link-text">
+          <strong>Contact Us</strong>
+          <small>+201005313172</small>
+        </div>
+
+        <span class="arrow">›</span>
+
+      </a>
+
+      <!-- WHATSAPP -->
+      <a class="link-card"
+         href="https://wa.me/201005313172"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="icon">🗨️</div>
+
+        <div class="link-text">
+          <strong>WhatsApp Obour</strong>
+          <small>Chat with Us</small>
+        </div>
+
+        <span class="arrow">›</span>
+
+      </a>
+
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
   <footer class="footer">
+
     <span></span>
     Mercato Optics · OFFICIAL LINKS
+
   </footer>
 
 </div>
+
 </body>
 </html>
